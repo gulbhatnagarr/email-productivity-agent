@@ -1,0 +1,52 @@
+[
+  {
+    "id": "1",
+    "sender": "manager@company.com",
+    "subject": "Project status meeting tomorrow",
+    "body": "Hi, can we meet tomorrow at 3 PM to discuss the Q4 roadmap and your pending tasks? Please confirm and share a brief agenda.",
+    "timestamp": "2025-11-20T10:30:00",
+    "category": "Important",
+    "action_items": [],
+    "drafts": []
+  },
+  {
+    "id": "2",
+    "sender": "newsletter@saas-tool.com",
+    "subject": "Your weekly productivity tips",
+    "body": "Here are 5 tips to stay productive this week and a summary of new features...",
+    "timestamp": "2025-11-19T09:00:00",
+    "category": "Newsletter",
+    "action_items": [],
+    "drafts": []
+  },
+  {
+    "id": "3",
+    "sender": "hr@company.com",
+    "subject": "[URGENT] Submit your timesheet",
+    "body": "Please submit your timesheet for this week by EOD today.",
+    "timestamp": "2025-11-18T18:15:00",
+    "category": "Important",
+    "action_items": [],
+    "drafts": []
+  },
+  {
+    "id": "4",
+    "sender": "unknown@spam-offer.biz",
+    "subject": "WIN a free iPhone now!!!",
+    "body": "Click this link to claim your free iPhone. Limited time offer.",
+    "timestamp": "2025-11-17T22:00:00",
+    "category": "Spam",
+    "action_items": [],
+    "drafts": []
+  },
+  {
+    "id": "5",
+    "sender": "teammate@company.com",
+    "subject": "Update on analytics dashboard",
+    "body": "Hey, I’ve completed the first version of the dashboard. Can you review it by Friday and share feedback?",
+    "timestamp": "2025-11-17T15:45:00",
+    "category": "Important",
+    "action_items": [],
+    "drafts": []
+  }
+]
